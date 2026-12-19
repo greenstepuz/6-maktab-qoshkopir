@@ -504,7 +504,7 @@ export function ContentProvider({ children }: { children: ReactNode }) {
       /* ignore */
     }
     setContent(cloneSeed());
-    logActivity("reset", "Kontent demo holatga qaytarildi");
+    logActivity("reset", "Kontent boshlang‘ich holatga qaytarildi");
   }, [logActivity]);
 
   const clearActivity = useCallback(() => {
@@ -586,7 +586,7 @@ export function useContentStore() {
 
 /**
  * Read-side adapter for the public site. The admin panel edits the Uzbek
- * content; the other three locales keep their curated demo translations,
+ * content; the other locale keeps its curated translations,
  * while contact details and social links are shared across every locale.
  */
 export function useSiteContent() {

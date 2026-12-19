@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
-import { PageHeader, DemoNote, EmptyState } from "@/components/ui/page-header";
+import { PageHeader, EmptyState } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 
 interface LightboxState {
@@ -155,7 +155,6 @@ export function Teachers() {
           </div></Reveal>
         )}
 
-        <DemoNote>{t.teachers.note}</DemoNote>
       </div>
 
       {mounted &&

@@ -5,7 +5,7 @@ import { Quote } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
 import { images } from "@/lib/data";
-import { PageHeader, DemoNote } from "@/components/ui/page-header";
+import { PageHeader } from "@/components/ui/page-header";
 import { Counter, Reveal } from "@/components/ui/reveal";
 
 export function About() {
@@ -138,7 +138,6 @@ export function About() {
           </div></Reveal>
         </div>
 
-        <DemoNote>{t.footer.demoNote}</DemoNote>
       </div>
     </section>
   );

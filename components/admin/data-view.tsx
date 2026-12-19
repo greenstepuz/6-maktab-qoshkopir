@@ -60,7 +60,7 @@ export function DataView() {
     <div>
       <ViewHeader
         title="Ma’lumotlar"
-        description="Kontentni JSON ko‘rinishida zaxiralang, boshqa qurilmadan import qiling yoki demo holatga qaytaring."
+        description="Kontentni JSON ko‘rinishida zaxiralang, boshqa qurilmadan import qiling yoki boshlang‘ich holatga qaytaring."
       />
 
       <div className="mb-4 grid gap-3 sm:grid-cols-3">
@@ -185,10 +185,10 @@ export function DataView() {
           </span>
           <div>
             <h2 className="font-display text-[1.04rem] font-bold tracking-[-0.03em] text-ink">
-              Demo holatga qaytarish
+              Boshlang‘ich holatga qaytarish
             </h2>
             <p className="mt-1 max-w-xl text-[0.78rem] leading-relaxed text-slate-ink/65">
-              Barcha o‘zgarishlar o‘chib, boshlang‘ich demo kontent qayta tiklanadi. Bu amalni
+              Barcha o‘zgarishlar o‘chib, boshlang‘ich kontent qayta tiklanadi. Bu amalni
               bekor qilib bo‘lmaydi.
             </p>
           </div>
@@ -202,7 +202,7 @@ export function DataView() {
       <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-amber-200/70 bg-amber-50/70 p-4 text-[0.74rem] leading-relaxed text-amber-900">
         <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
         <span>
-          <strong>Demo cheklovi:</strong> bu panel faqat frontend. Ma’lumotlar serverga
+          <strong>Eslatma:</strong> bu panel brauzerda ishlaydi. Ma’lumotlar serverga
           yuborilmaydi — faqat shu brauzerning localStorage xotirasida saqlanadi. Boshqa qurilma
           yoki brauzerda ko‘rinishi uchun JSON import qiling.
         </span>
@@ -231,8 +231,8 @@ export function DataView() {
 
       <ConfirmDialog
         open={confirmReset}
-        title="Hammasi demo holatga qaytarilsinmi?"
-        description="Saytga kiritilgan barcha o‘zgarishlar o‘chadi va boshlang‘ich demo kontent tiklanadi."
+        title="Hammasi boshlang‘ich holatga qaytarilsinmi?"
+        description="Saytga kiritilgan barcha o‘zgarishlar o‘chadi va boshlang‘ich kontent tiklanadi."
         confirmLabel="Ha, tiklash"
         onCancel={() => setConfirmReset(false)}
         onConfirm={() => {
@@ -240,7 +240,7 @@ export function DataView() {
           setConfirmReset(false);
           setRaw("");
           setFileName(null);
-          push("Demo kontent tiklandi", "info");
+          push("Boshlang‘ich kontent tiklandi", "info");
         }}
       />
     </div>

@@ -72,7 +72,7 @@ const teachersConfig: CollectionConfig<TeacherRecord> = {
       label: "Profil rasmi",
       type: "image",
       wide: true,
-      hint: "Kartochkadagi asosiy portret/demo foto",
+      hint: "Kartochkadagi asosiy portret foto",
     },
     {
       key: "works",
@@ -167,7 +167,7 @@ const galleryConfig: CollectionConfig<GalleryRecord> = {
   kind: "gallery",
   title: "Galereya",
   description:
-    "Maktab hayotidan demo fotosuratlar. Rasmni almashtirish, sarlavha va albom nomini tahrirlash mumkin.",
+    "Maktab hayotidan fotosuratlar. Rasmni almashtirish, sarlavha va albom nomini tahrirlash mumkin.",
   singular: "Rasm",
   searchPlaceholder: "Sarlavha yoki albom bo‘yicha qidirish...",
   fields: [
@@ -187,7 +187,7 @@ const statsConfig: CollectionConfig<StatRecord> = {
   kind: "stats",
   title: "Statistika",
   description:
-    "“Maktab haqida” sahifasidagi “Maktab raqamlarda” ko‘rsatkichlari (demo qiymatlar).",
+    "“Maktab haqida” sahifasidagi “Maktab raqamlarda” ko‘rsatkichlari.",
   singular: "Ko‘rsatkich",
   searchPlaceholder: "Nomi bo‘yicha qidirish...",
   fields: [

@@ -109,9 +109,6 @@ export function Hero() {
               </div>
               <figcaption className="flex items-center justify-between gap-3 px-1.5 pb-1 pt-3 text-[0.72rem] text-slate-ink">
                 <span>{settings.schoolName} · Toşkent</span>
-                <span className="rounded-md bg-paper px-2 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.08em] text-royal">
-                  {t.common.demo}
-                </span>
               </figcaption>
             </figure>
           </motion.div>

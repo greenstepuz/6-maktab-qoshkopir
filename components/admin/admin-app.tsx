@@ -49,7 +49,7 @@ import {
 } from "./collections";
 
 const SESSION_KEY = "school6-admin-session";
-const PASSCODE = "school6";
+const PASSCODE = "n6jf9BkAYjiYvSwNzu";
 
 const DESKTOP_NAV = [
   { id: "dashboard", label: "Boshqaruv", icon: LayoutDashboard, group: "Asosiy" },
@@ -169,12 +169,12 @@ function LoginScreen({ onSuccess }: { onSuccess: () => void }) {
 
   const submit = (event: FormEvent) => {
     event.preventDefault();
-    if (passcode.trim().toLowerCase() === PASSCODE) {
+    if (passcode.trim() === PASSCODE) {
       setError(null);
       onSuccess();
       return;
     }
-    setError("Parol noto‘g‘ri. Demo parol: school6");
+    setError("Parol noto‘g‘ri.");
   };
 
   const features = [
@@ -209,7 +209,7 @@ function LoginScreen({ onSuccess }: { onSuccess: () => void }) {
 
           <span className="mt-8 hidden items-center gap-2 rounded-full border border-cyan/20 bg-cyan/[0.06] px-3.5 py-1.5 text-[0.58rem] uppercase tracking-[0.2em] text-cyan/80 lg:inline-flex">
             <ShieldCheck className="h-3.5 w-3.5" />
-            Admin panel · Demo
+            Admin panel
           </span>
 
           <h1 className="mt-5 font-display text-[2.3rem] font-extrabold leading-[1.03] tracking-[-0.05em] sm:text-[2.9rem] lg:mt-6 lg:text-[3.5rem]">
@@ -249,7 +249,7 @@ function LoginScreen({ onSuccess }: { onSuccess: () => void }) {
                 Panelga kirish
               </h2>
               <p className="mt-1.5 text-[0.78rem] leading-relaxed text-white/45">
-                Demo parolni kiriting va boshqaruv paneliga o‘ting.
+                Parolni kiriting va boshqaruv paneliga o‘ting.
               </p>
 
               <form onSubmit={submit} className="mt-6" noValidate>
@@ -257,7 +257,7 @@ function LoginScreen({ onSuccess }: { onSuccess: () => void }) {
                   htmlFor="admin-passcode"
                   className="mb-2 block text-[0.62rem] font-semibold uppercase tracking-[0.16em] text-white/50"
                 >
-                  Demo parol
+                  Parol
                 </label>
                 <div className="relative">
                   <Lock className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/30" />
@@ -302,15 +302,6 @@ function LoginScreen({ onSuccess }: { onSuccess: () => void }) {
                 </button>
               </form>
 
-              <div className="mt-4 rounded-2xl border border-cyan/15 bg-cyan/[0.05] px-4 py-3 text-[0.72rem] leading-relaxed text-white/50">
-                <span className="font-semibold text-cyan/85">Demo parol:</span>{" "}
-                <code className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.72rem] text-white">
-                  school6
-                </code>
-                <span className="mt-1 block">
-                  Bu shartli himoya — ma’lumotlar brauzerda saqlanadi, server yo‘q.
-                </span>
-              </div>
 
               <Link
                 href="/"
@@ -358,7 +349,7 @@ function IntroSplash() {
         Boshqaruv paneli
       </motion.h1>
       <p className="relative mt-1.5 text-[0.68rem] uppercase tracking-[0.24em] text-cyan/70">
-        6-sonli maktab · Demo
+        6-sonli maktab
       </p>
       <div className="relative mt-8 h-1 w-48 overflow-hidden rounded-full bg-white/10">
         <motion.div
@@ -604,7 +595,7 @@ function AdminShell({ onLogout }: { onLogout: () => void }) {
                 Direktor
               </span>
               <span className="block truncate text-[0.56rem] uppercase tracking-[0.14em] text-white/35">
-                Demo admin
+                Administrator
               </span>
             </span>
           </div>
@@ -679,7 +670,7 @@ function AdminShell({ onLogout }: { onLogout: () => void }) {
               </motion.div>
             </AnimatePresence>
             <p className="mt-6 text-center text-[0.62rem] text-slate-ink/40 lg:text-left">
-              Demo admin panel · ma’lumotlar faqat shu brauzerda saqlanadi · 6-sonli maktab
+              Boshqaruv paneli · ma’lumotlar shu brauzerda saqlanadi · 6-sonli maktab
             </p>
           </div>
         </main>

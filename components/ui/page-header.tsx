@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ChevronRight, Info, Inbox } from "lucide-react";
+import { ChevronRight, Inbox } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { EASE } from "@/lib/motion";
 
@@ -55,21 +55,6 @@ export function PageHeader({ label, title, accent, lead, children }: PageHeaderP
         </div>
       </motion.div>
     </header>
-  );
-}
-
-export function DemoNote({ children }: { children: ReactNode }) {
-  return (
-    <motion.p
-      initial={{ opacity: 0, y: 12 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.55, ease: EASE }}
-      className="mt-8 flex items-start gap-2 rounded-lg border border-[#e2e8f3] bg-white px-4 py-3 text-[0.75rem] leading-relaxed text-slate-ink"
-    >
-      <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-ink/60" aria-hidden="true" />
-      <span>{children}</span>
-    </motion.p>
   );
 }
 

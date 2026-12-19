@@ -99,9 +99,6 @@ export function Footer() {
                 {t.contact.hoursLabel}
               </div>
               <p className="text-[0.8rem] leading-relaxed text-slate-ink">{settings.hours}</p>
-              <p className="mt-4 rounded-lg border border-[#e2e8f3] bg-paper px-3 py-2 text-[0.68rem] leading-relaxed text-slate-ink">
-                {t.footer.demoNote}
-              </p>
             </div>
           </div>
         </div>

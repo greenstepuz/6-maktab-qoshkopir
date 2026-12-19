@@ -1,9 +1,8 @@
 # 6-sonli umumta’lim maktabi — sayt
 
 Toshkent shahridagi 6-sonli davlat umumta’lim maktabi uchun oddiy, rasmiy
-uslubdagi demo sayt. Sayt to‘liq frontend: backend, baza, autentifikatsiya
-yoki haqiqiy API yo‘q. Barcha matn, raqam, manzil va natijalar **demo**
-maqsadida kiritilgan.
+uslubdagi sayt. Sayt to‘liq frontend: backend, baza, autentifikatsiya
+yoki haqiqiy API yo‘q. Kontent admin panel orqali brauzer xotirasida (`localStorage`) yuritiladi.
 
 ## Texnologiyalar
 
@@ -27,7 +26,7 @@ va faqat tugma/havola orqali ochiladi:
 | `/achievements` | Yutuqlar (kategoriya tugmalari bilan) |
 | `/gallery` | Galereya (lightbox bilan) |
 | `/events` | Tadbirlar |
-| `/contact` | Aloqa (demo forma bilan) |
+| `/contact` | Aloqa (email orqali murojaat bilan) |
 | `/admin` | Boshqaruv paneli |
 
 Header, mobil menyu, bosh sahifadagi tezkor tugmalar va footer havolalari
@@ -60,27 +59,27 @@ Production ko‘rinishi hozir **3006** portda ishga tushirilgan:
 
 Manzil: **http://localhost:3006/admin** (yoki dev rejimida `/admin`).
 
-- Demo parol: **`school6`** (faqat session xotirasida saqlanadi; bu shartli
-  himoya, server yo‘q).
+- Parol login sahifasida ko‘rsatilmaydi (faqat session xotirasida saqlanadi;
+  bu shartli himoya, server yo‘q).
 - Kirgandan so‘ng qisqa intro va **Boshqaruv** (dashboard) ochiladi.
 - Panel bir varaqdan iborat uzun sahifa emas: desktop’da chap sidebar,
   mobil’da pastki tab navigatsiya orqali alohida bo‘limlar almashinadi.
 - Bo‘limlar: Boshqaruv, Yangiliklar (qoralama/chop etish, qidiruv, filtr),
   O‘qituvchilar, Tadbirlar, Galereya, Statistika, Sozlamalar (maktab nomi,
   tagline, manzil, telefon, email, ish vaqti, ijtimoiy tarmoqlar),
-  Ma’lumotlar (JSON eksport/import, demo holatga tiklash).
+  Ma’lumotlar (JSON eksport/import, boshlang‘ich holatga tiklash).
 - “Yana” sahifasi mobil’da qolgan bo‘limlarni va chiqishni ko‘rsatadi.
 - Har bir bo‘limda qo‘shish/tahrirlash/o‘chirish Drawer formalari, tasdiq
-  oynalari, toast xabarlar va rasm tanlash (demo rasm kutubxonasi yoki URL)
+  oynalari, toast xabarlar va rasm tanlash (rasm kutubxonasi yoki URL)
   mavjud.
 - O‘zgarishlar `localStorage` (`school6-content-v2`) da saqlanadi va saytning
-  o‘zbekcha versiyasida darhol ko‘rinadi. Boshqa tillar o‘z demo tarjimalarini
+  o‘zbekcha versiyasida darhol ko‘rinadi. Rus tili o‘z tarjimalarini
   saqlaydi; sozlamalardagi aloqa ma’lumotlari barcha tillarda umumiy.
 - Saytning footer qismida “Admin panel” havolasi bor.
 
 ## Rasmlar manbasi
 
-Barcha fotolar [Pexels](https://www.pexels.com) demo to‘plamidan olingan.
+Barcha fotolar [Pexels](https://www.pexels.com) to‘plamidan olingan.
 Litsenziya: Pexels License (bepul foydalanish, atributsiya talab qilinmaydi,
 lekin quyida ko‘rsatilgan).
 
@@ -111,12 +110,11 @@ lekin quyida ko‘rsatilgan).
 | `teachers/teacher-3.jpg` | [415829](https://www.pexels.com/photo/415829/) |
 | `teachers/teacher-4.jpg` | [614810](https://www.pexels.com/photo/614810/) |
 
-## Demo chegaralari
+## Cheklovlar
 
-- Statistika, o‘qituvchi ismlari, yangiliklar, yutuqlar va manzil — demo.
-- O‘qituvchilar monogramma bilan ko‘rsatilgan; haqiqiy shaxslar tasvirlanmagan.
-- Aloqa formasi hech qayerga ma’lumot yubormaydi; faqat vizual prototip.
-- `robots: noindex` — demo sayt qidiruvga chiqmasligi uchun.
+- Sayt statik (frontend-only): kontent brauzer `localStorage` xotirasida saqlanadi — har bir qurilma/brauzerda alohida. Ko‘p qurilmali yagona baza uchun kelajakda backend kerak bo‘ladi.
+- Aloqa formasi xabarni email dasturi orqali maktab emailiga yuboradi (mailto).
+- Admin panel paroli login sahifasida ko‘rsatilmaydi; u faqat brauzer tomonidagi shartli himoya.
 
 ## Tuzilma
 

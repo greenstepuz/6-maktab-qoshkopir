@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ArrowRight, CalendarDays, Clock3, MapPin } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
-import { PageHeader, DemoNote, EmptyState } from "@/components/ui/page-header";
+import { PageHeader, EmptyState } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 import { MediaGallery } from "@/components/ui/media-gallery";
 
@@ -94,7 +94,6 @@ export function Events() {
           </div></Reveal>
         )}
 
-        <DemoNote>{t.footer.demoNote}</DemoNote>
       </div>
     </section>
   );

@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import { ArrowLeft, ArrowRight, Expand, X } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
-import { PageHeader, DemoNote, EmptyState } from "@/components/ui/page-header";
+import { PageHeader, EmptyState } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 
 export function Gallery() {
@@ -105,7 +105,6 @@ export function Gallery() {
           </div></Reveal>
         )}
 
-        <DemoNote>{t.gallery.note}</DemoNote>
       </div>
 
       {mounted &&

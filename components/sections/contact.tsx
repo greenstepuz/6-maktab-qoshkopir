@@ -36,6 +36,11 @@ export function Contact() {
       setError(t.contact.consent);
       return;
     }
+    const subject = encodeURIComponent(`Sayt orqali murojaat — ${form.name.trim()}`);
+    const body = encodeURIComponent(
+      `Ism: ${form.name.trim()}\nAloqa: ${form.contact.trim()}\n\n${form.message.trim()}`,
+    );
+    window.location.href = `mailto:${settings.email}?subject=${subject}&body=${body}`;
     setError(null);
     setStatus("sending");
     window.setTimeout(() => setStatus("success"), 900);
@@ -155,9 +160,6 @@ export function Contact() {
                     {t.contact.formNote}
                   </p>
                 </div>
-                <span className="rounded-md border border-[#dbe3f0] px-2.5 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.1em] text-slate-ink">
-                  {t.common.demo}
-                </span>
               </div>
 
               <div className="mt-6">

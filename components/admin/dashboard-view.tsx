@@ -152,7 +152,7 @@ export function DashboardView({
     {
       label: "Galereya",
       value: content.gallery.length,
-      note: "Demo fotosuratlar",
+      note: "Fotosuratlar",
       icon: Images,
       tone: "bg-white text-ink border border-[#e6ecf8]",
       light: true,

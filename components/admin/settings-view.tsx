@@ -115,7 +115,7 @@ export function SettingsView() {
                   Aloqa ma’lumotlari
                 </h2>
                 <p className="text-[0.68rem] text-slate-ink/55">
-                  Demo manzil va kontaktlar
+                  Manzil va kontaktlar
                 </p>
               </div>
             </div>
@@ -182,9 +182,6 @@ export function SettingsView() {
               <div className="flex items-center justify-between gap-3">
                 <span className="text-[0.55rem] uppercase tracking-[0.22em] text-cyan/70">
                   Saytdagi ko‘rinish
-                </span>
-                <span className="rounded-full border border-white/15 px-2.5 py-1 text-[0.5rem] uppercase tracking-[0.14em] text-white/45">
-                  Demo
                 </span>
               </div>
               <h2 className="mt-5 font-display text-[1.7rem] font-bold leading-tight tracking-[-0.04em]">

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: "%s — 6-sonli maktab",
   },
   description:
-    "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy demo sayti: maktab haqida maʼlumot, yangiliklar, öqituvçilar, tadbirlar va aloqa maʼlumotlari.",
+    "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti: maktab haqida maʼlumot, yangiliklar, öqituvçilar, tadbirlar va aloqa maʼlumotlari.",
   keywords: [
     "6-sonli maktab",
     "Toşkent maktabi",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "6-sonli umumtaʼlim maktabi — Toşkent",
     description:
-      "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy demo sayti.",
+      "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti.",
     type: "website",
     locale: "uz_UZ",
     siteName: "6-sonli umumta’lim maktabi",
@@ -45,7 +45,6 @@ export const metadata: Metadata = {
       "Maktab haqida maʼlumot, yangiliklar, öqituvçilar va aloqa maʼlumotlari.",
     images: ["/images/hero-main.jpg"],
   },
-  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {

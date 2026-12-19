@@ -3,7 +3,7 @@
 import { Clock3 } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
-import { PageHeader, DemoNote, EmptyState } from "@/components/ui/page-header";
+import { PageHeader, EmptyState } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 import { MediaGallery } from "@/components/ui/media-gallery";
 
@@ -100,7 +100,6 @@ export function News() {
           <EmptyState>{t.news.empty}</EmptyState>
         )}
 
-        <DemoNote>{t.footer.demoNote}</DemoNote>
       </div>
     </section>
   );

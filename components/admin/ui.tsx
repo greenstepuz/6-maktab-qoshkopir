@@ -277,7 +277,7 @@ export function ImagePicker({
           </span>
         )}
         <span className="absolute bottom-2 left-2 rounded-full bg-black/45 px-2.5 py-1 text-[0.55rem] uppercase tracking-[0.14em] text-white backdrop-blur">
-          Demo rasm
+          Rasm
         </span>
       </div>
       <div className="grid max-h-40 grid-cols-4 gap-2 overflow-y-auto rounded-2xl border border-[#e6ecf8] bg-[#fbfcff] p-2 sm:grid-cols-5">

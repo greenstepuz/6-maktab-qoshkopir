@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { Award, Medal, Star } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/content-store";
-import { PageHeader, DemoNote, EmptyState } from "@/components/ui/page-header";
+import { PageHeader, EmptyState } from "@/components/ui/page-header";
 import { Reveal } from "@/components/ui/reveal";
 
 export function Achievements() {
@@ -114,7 +114,6 @@ export function Achievements() {
           </div>
         </div></Reveal>
 
-        <DemoNote>{t.achievements.note}</DemoNote>
       </div>
     </section>
   );

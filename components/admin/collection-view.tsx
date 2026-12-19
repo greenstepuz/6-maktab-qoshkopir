@@ -709,7 +709,7 @@ export function CollectionView<T extends { id: string }>({
         footer={
           <div className="flex items-center justify-between gap-3">
             <span className="hidden text-[0.64rem] text-slate-ink/45 sm:block">
-              Demo ma’lumot · brauzer xotirasida saqlanadi
+              Ma’lumotlar brauzer xotirasida saqlanadi
             </span>
             <div className="flex w-full justify-end gap-2 sm:w-auto">
               <Button variant="secondary" onClick={close}>
