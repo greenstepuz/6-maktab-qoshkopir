@@ -124,7 +124,7 @@ export function SettingsView() {
                 <TextInput
                   value={form.address}
                   onChange={(event) => set("address", event.target.value)}
-                  placeholder="Toshkent shahri, ..."
+                  placeholder="Qo‘shkopir tumani, ..."
                 />
               </Field>
               <Field label="Telefon" required>

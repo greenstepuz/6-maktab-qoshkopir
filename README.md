@@ -1,6 +1,6 @@
 # 6-sonli umumta’lim maktabi — sayt
 
-Toshkent shahridagi 6-sonli davlat umumta’lim maktabi uchun oddiy, rasmiy
+Xorazm viloyati Qo‘shkopir tumanidagi 6-sonli davlat umumta’lim maktabi uchun oddiy, rasmiy
 uslubdagi sayt. Sayt to‘liq frontend: backend, baza, autentifikatsiya
 yoki haqiqiy API yo‘q. Kontent admin panel orqali brauzer xotirasida (`localStorage`) yuritiladi.
 

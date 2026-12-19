@@ -144,8 +144,24 @@ export function Contact() {
                 {settings.schoolName}
               </p>
               <p className="mt-1 text-[0.78rem] leading-relaxed text-slate-ink">
-                {t.contact.mapNote}
+                {settings.address}
               </p>
+              <iframe
+                title={t.contact.mapLabel}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(settings.address)}&z=16&output=embed`}
+                className="mt-3 h-52 w-full rounded-lg border border-[#dbe3f0] bg-[#e8eef8]"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+              <a
+                href={`https://maps.google.com/?q=${encodeURIComponent(settings.address)}`}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2.5 inline-flex items-center gap-1.5 text-[0.76rem] font-semibold text-royal hover:underline"
+              >
+                {t.contact.mapNote}
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
             </div></Reveal>
           </div>
 

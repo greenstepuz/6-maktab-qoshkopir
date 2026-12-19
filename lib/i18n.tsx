@@ -204,9 +204,9 @@ export interface Content {
 
 const uz: Content = {
   meta: {
-    title: "6-sonli umumta’lim maktabi — Toshkent",
+    title: "6-sonli umumta’lim maktabi — Qo‘shkopir",
     description:
-      "Toshkent shahridagi 6-sonli davlat umumta’lim maktabining rasmiy sayti: yangiliklar, o‘qituvchilar, tadbirlar va aloqa ma’lumotlari.",
+      "Qo‘shkopir tumanidagi 6-sonli davlat umumta’lim maktabining rasmiy sayti: yangiliklar, o‘qituvchilar, tadbirlar va aloqa ma’lumotlari.",
   },
   nav: {
     home: "Bosh sahifa",
@@ -244,32 +244,32 @@ const uz: Content = {
     noData: "Hozircha ma’lumot kiritilmagan.",
   },
   hero: {
-    eyebrow: "Toshkent shahri · Davlat umumta’lim maktabi",
+    eyebrow: "Xorazm viloyati · Davlat umumta’lim maktabi",
     titleLines: ["6-sonli", "umumta’lim"],
     accent: "maktabi",
     description:
-      "Toshkent shahridagi 6-sonli umumta’lim maktabining rasmiy sayti. Bu yerda maktab haqidagi ma’lumotlar, yangiliklar, o‘qituvchilar va aloqa ma’lumotlari bilan tanishishingiz mumkin.",
+      "Qo‘shkopir tumanidagi 6-sonli umumta’lim maktabining rasmiy sayti. Bu yerda maktab haqidagi ma’lumotlar, yangiliklar, o‘qituvchilar va aloqa ma’lumotlari bilan tanishishingiz mumkin.",
     ctaPrimary: "Maktab haqida",
     ctaSecondary: "Aloqa ma’lumotlari",
     badge: "1986-yildan buyon",
     floatingTitle: "1986",
     floatingText: "Maktab tashkil etilgan yil",
     mini: [
-      { value: "1986", label: "tashkil etilgan yil" },
+      { value: "625", label: "o‘quvchi" },
       { value: "1–11", label: "sinflar" },
       { value: "Davlat", label: "maktab turi" },
     ],
-    tags: ["Umumta’lim", "Davlat maktabi", "Toshkent", "1986"],
+    tags: ["Umumta’lim", "Davlat maktabi", "Qo‘shkopir", "1986"],
   },
   about: {
     label: "Maktab haqida",
     title: "Maktab tarixi va",
     accent: "bugungi kuni",
     lead:
-      "6-sonli umumta’lim maktabi 1986-yilda Toshkent shahrida tashkil etilgan. Maktabda 1-sinfdan 11-sinfgacha o‘quvchilar ta’lim oladi.",
+      "6-sonli umumta’lim maktabi Xorazm viloyati Qo‘shkopir tumanida joylashgan davlat maktabidir. Maktabda 1-sinfdan 11-sinfgacha o‘quvchilar ta’lim oladi.",
     body:
       "Maktab davlat umumta’lim muassasasi bo‘lib, o‘quvchilarga davlat ta’lim standartlari asosida bilim beradi. O‘quv jarayonida ona tili, matematika, tabiiy fanlar, chet tillari, tarix, informatika va boshqa fanlar o‘qitiladi. Maktabda o‘quvchilarning bilim olishi, tarbiyasi va sog‘lom hayot tarzi uchun sharoit yaratishga e’tibor qaratiladi.",
-    signature: { name: "Dilnoza Tursunova", role: "Maktab direktori" },
+    signature: { name: "Ibragimov G‘ayrat Muhammadovich", role: "Maktab direktori" },
     quote:
       "Maktabning vazifasi — har bir o‘quvchiga puxta bilim berish, uni mustaqil fikrlashga va o‘z yo‘lini topishga tayyorlash.",
     imageCaption: "Maktab binosi",
@@ -305,8 +305,8 @@ const uz: Content = {
     accent: "ko‘rsatkichlar",
     note: "Ko‘rsatkichlar har oʻquv yili boshida yangilanadi.",
     items: [
-      { value: 2400, suffix: "+", label: "O‘quvchi", text: "1–11-sinflarda ta’lim olayotgan o‘quvchilar." },
-      { value: 128, suffix: "", label: "O‘qituvchi", text: "Maktabda faoliyat yuritayotgan pedagog xodimlar." },
+      { value: 625, suffix: "", label: "O‘quvchi", text: "1–11-sinflarda ta’lim olayotgan o‘quvchilar." },
+      { value: 56, suffix: "", label: "O‘qituvchi", text: "Pedagog xodimlar: 8 erkak, 48 ayol." },
       { value: 64, suffix: "", label: "Sinf", text: "O‘quv xonalari va sinflar soni." },
       { value: 210, suffix: "+", label: "Natija", text: "Olimpiada va musobaqalardagi ishtirok." },
     ],
@@ -516,15 +516,15 @@ const uz: Content = {
     lead:
       "Maktab haqida savollaringiz bo‘lsa, quyidagi aloqa ma’lumotlari orqali bog‘lanishingiz yoki xabar yuborishingiz mumkin.",
     addressLabel: "Manzil",
-    address: "Toshkent shahri, 6-sonli umumta’lim maktabi",
+    address: "Qo‘shkopir tumani, Ayronko‘l mahallasi, Yoshlik ko‘chasi 79A uy, 6-sonli umumta’lim maktabi",
     phoneLabel: "Telefon",
-    phone: "+998 71 000-00-06",
+    phone: "+998 99 396-74-02",
     emailLabel: "Elektron pochta",
     email: "info@school6.uz",
     hoursLabel: "Ish vaqti",
     hours: "Dushanba–shanba, 08:00–18:00",
     mapLabel: "Manzil",
-    mapNote: "Maktab manzili xaritada belgilangan.",
+    mapNote: "Xaritada ochish",
     formTitle: "Xabar yuborish",
     formNote: "Murojaatingiz email orqali maktabga yuboriladi.",
     name: "Ismingiz",
@@ -542,7 +542,7 @@ const uz: Content = {
   },
   footer: {
     tagline:
-      "Toshkent shahridagi 6-sonli davlat umumta’lim maktabining rasmiy sayti.",
+      "Qo‘shkopir tumanidagi 6-sonli davlat umumta’lim maktabining rasmiy sayti.",
     navTitle: "Bo‘limlar",
     contactTitle: "Aloqa",
     followTitle: "Ijtimoiy tarmoqlar",
@@ -557,9 +557,9 @@ const uz: Content = {
 
 const ru: Content = {
   meta: {
-    title: "Школа № 6 — Ташкент",
+    title: "Школа № 6 — Кошкопир",
     description:
-      "Официальный сайт государственной общеобразовательной школы № 6 в Ташкенте: новости, учителя, мероприятия и контакты.",
+      "Официальный сайт государственной общеобразовательной школы № 6 в Кошкопирском районе: новости, учителя, мероприятия и контакты.",
   },
   nav: {
     home: "Главная",
@@ -597,32 +597,32 @@ const ru: Content = {
     noData: "Пока информация не добавлена.",
   },
   hero: {
-    eyebrow: "Город Ташкент · Государственная общеобразовательная школа",
+    eyebrow: "Город Кошкопир · Государственная общеобразовательная школа",
     titleLines: ["Общеобразовательная", "школа"],
     accent: "№ 6",
     description:
-      "Официальный сайт общеобразовательной школы № 6 города Ташкента. Здесь вы можете ознакомиться с информацией о школе, новостями, учителями и контактами.",
+      "Официальный сайт общеобразовательной школы № 6 Кошкопирского района. Здесь вы можете ознакомиться с информацией о школе, новостями, учителями и контактами.",
     ctaPrimary: "О школе",
     ctaSecondary: "Контактная информация",
     badge: "С 1986 года",
     floatingTitle: "1986",
     floatingText: "Год основания школы",
     mini: [
-      { value: "1986", label: "год основания" },
+      { value: "625", label: "учеников" },
       { value: "1–11", label: "классы" },
       { value: "Гос.", label: "тип школы" },
     ],
-    tags: ["Общеобразовательная", "Государственная школа", "Ташкент", "1986"],
+    tags: ["Общеобразовательная", "Государственная школа", "Кошкопир", "1986"],
   },
   about: {
     label: "О школе",
     title: "История школы и",
     accent: "сегодняшний день",
     lead:
-      "Общеобразовательная школа № 6 была основана в 1986 году в городе Ташкенте. В школе обучаются ученики с 1 по 11 класс.",
+      "Общеобразовательная школа № 6 — государственная школа в Кошкопирском районе Хорезмской области. В школе обучаются ученики с 1 по 11 класс.",
     body:
       "Школа является государственным общеобразовательным учреждением и даёт знания на основе государственных образовательных стандартов. Изучаются родной язык, математика, естественные науки, иностранные языки, история, информатика и другие предметы. В школе уделяется внимание созданию условий для учёбы, воспитания и здорового образа жизни.",
-    signature: { name: "Дилноза Турсунова", role: "Директор школы" },
+    signature: { name: "Ибрагимов Гайрат Мухаммадович", role: "Директор школы" },
     quote:
       "Задача школы — дать каждому ученику прочные знания и подготовить его к самостоятельному мышлению и поиску своего пути.",
     imageCaption: "Здание школы",
@@ -658,8 +658,8 @@ const ru: Content = {
     accent: "показатели",
     note: "Показатели обновляются в начале каждого учебного года.",
     items: [
-      { value: 2400, suffix: "+", label: "Ученики", text: "Ученики 1–11 классов." },
-      { value: 128, suffix: "", label: "Учителя", text: "Педагогические работники школы." },
+      { value: 625, suffix: "", label: "Ученики", text: "Ученики 1–11 классов." },
+      { value: 56, suffix: "", label: "Учителя", text: "Педагогические работники: 8 мужчин, 48 женщин." },
       { value: 64, suffix: "", label: "Классы", text: "Учебные кабинеты и классы." },
       { value: 210, suffix: "+", label: "Результаты", text: "Участие в олимпиадах и конкурсах." },
     ],
@@ -868,15 +868,15 @@ const ru: Content = {
     lead:
       "Если у вас есть вопросы о школе, вы можете связаться с нами по указанным ниже контактам или отправить сообщение.",
     addressLabel: "Адрес",
-    address: "Город Ташкент, общеобразовательная школа № 6",
+    address: "Кошкопирский район, махалля Айронкуль, улица Ёшлик, дом 79A, общеобразовательная школа № 6",
     phoneLabel: "Телефон",
-    phone: "+998 71 000-00-06",
+    phone: "+998 99 396-74-02",
     emailLabel: "Электронная почта",
     email: "info@school6.uz",
     hoursLabel: "Часы работы",
     hours: "Понедельник–суббота, 08:00–18:00",
     mapLabel: "Расположение",
-    mapNote: "Школа отмечена на карте.",
+    mapNote: "Открыть на карте",
     formTitle: "Отправить сообщение",
     formNote: "Ваше сообщение будет отправлено школе по электронной почте.",
     name: "Ваше имя",
@@ -894,7 +894,7 @@ const ru: Content = {
   },
   footer: {
     tagline:
-      "Официальный сайт государственной общеобразовательной школы № 6 города Ташкента.",
+      "Официальный сайт государственной общеобразовательной школы № 6 Кошкопирского района.",
     navTitle: "Разделы",
     contactTitle: "Контакты",
     followTitle: "Соцсети",
@@ -934,6 +934,8 @@ function mapContentStrings<T>(value: T, fn: (text: string) => string): T {
 }
 
 function toNewAlphabetLatin(text: string): string {
+  // Emails and URLs keep their ASCII spelling (e.g. info@school6.uz).
+  if (text.includes("@") || text.includes("://")) return text;
   return text
     .replace(/[Oo][‘’'ʻʼ]/g, (m) => (m[0] === "O" ? "Ö" : "ö"))
     .replace(/[Gg][‘’'ʻʼ]/g, (m) => (m[0] === "G" ? "Ğ" : "ğ"))

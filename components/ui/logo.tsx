@@ -46,7 +46,7 @@ export function Logo({ variant = "dark", compact = false, className = "" }: Logo
               light ? "text-cyan/80" : "text-royal/80"
             }`}
           >
-            Toşkent şahri
+            Xorazm viloyati
           </span>
         </span>
       )}

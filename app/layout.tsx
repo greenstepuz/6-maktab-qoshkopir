@@ -18,21 +18,21 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL("https://school6.example"),
   title: {
-    default: "6-sonli umumtaʼlim maktabi — Toşkent",
+    default: "6-sonli umumtaʼlim maktabi — Qoşköpir",
     template: "%s — 6-sonli maktab",
   },
   description:
-    "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti: maktab haqida maʼlumot, yangiliklar, öqituvçilar, tadbirlar va aloqa maʼlumotlari.",
+    "Qoşköpir tumanidagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti: maktab haqida maʼlumot, yangiliklar, öqituvçilar, tadbirlar va aloqa maʼlumotlari.",
   keywords: [
     "6-sonli maktab",
-    "Toşkent maktabi",
+    "Qoşköpir maktabi",
     "davlat maktabi",
     "umumtaʼlim maktabi",
   ],
   openGraph: {
-    title: "6-sonli umumtaʼlim maktabi — Toşkent",
+    title: "6-sonli umumtaʼlim maktabi — Qoşköpir",
     description:
-      "Toşkent şahridagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti.",
+      "Qoşköpir tumanidagi 6-sonli davlat umumtaʼlim maktabining rasmiy sayti.",
     type: "website",
     locale: "uz_UZ",
     siteName: "6-sonli umumta’lim maktabi",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "6-sonli umumtaʼlim maktabi — Toşkent",
+    title: "6-sonli umumtaʼlim maktabi — Qoşköpir",
     description:
       "Maktab haqida maʼlumot, yangiliklar, öqituvçilar va aloqa maʼlumotlari.",
     images: ["/images/hero-main.jpg"],
