@@ -28,7 +28,6 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@netlify/plugin-nextjs": "^5.16.13",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
